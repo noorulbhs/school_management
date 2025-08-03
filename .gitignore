@@ -1,0 +1,55 @@
+# ===============================================
+# MERN School Management System - .gitignore
+# ===============================================
+
+# Node Modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Build/Distribution Files
+build/
+dist/
+.next/
+out/
+
+# Database Files
+*.sqlite
+*.sqlite3
+*.db
+database.db
+*.mdb
+
+# Upload/User Generated Content
+uploads/
+public/uploads/
+files/
+media/
+assets/uploads/
+
+# IDE/Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Coverage/Testing
+coverage/
+.nyc_output
+.jest/
+test-results/
+junit.xml
+
+# Temporary Files
+tmp/
+temp/
+.tmp/
+.cache/
+*.tmp
+*.temp

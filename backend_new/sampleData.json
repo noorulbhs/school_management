@@ -1,0 +1,54 @@
+{
+  "admins": [
+    {
+      "name": "Admin One",
+      "email": "admin1@example.com",
+      "password": "adminpass1"
+    }
+  ],
+  "students": [
+    {
+      "name": "Student One",
+      "email": "student1@example.com",
+      "rollNumber": "1001",
+      "class": "10A",
+      "password": "studentpass1"
+    }
+  ],
+  "teachers": [
+    {
+      "name": "Teacher One",
+      "email": "teacher1@example.com",
+      "subject": "Mathematics",
+      "password": "teacherpass1"
+    }
+  ],
+  "classes": [
+    {
+      "name": "10A",
+      "section": "A",
+      "classTeacher": "Teacher One"
+    }
+  ],
+  "subjects": [
+    {
+      "name": "Mathematics",
+      "code": "MATH101",
+      "teacher": "Teacher One"
+    }
+  ],
+  "notices": [
+    {
+      "title": "Holiday Notice",
+      "description": "School will be closed tomorrow.",
+      "date": "2025-07-31T00:00:00.000Z"
+    }
+  ],
+  "complains": [
+    {
+      "student": "Student One",
+      "subject": "Facilities",
+      "description": "Classroom fan not working."
+    }
+  ]
+}
